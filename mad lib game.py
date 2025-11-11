@@ -1,0 +1,10 @@
+adjective = input("enter your adjective:")
+noun = input("enter your noun:")
+liquid = input("enter your liquid:")
+verb = input("enter your verb:")
+verb = input("enter another verb:")
+
+print("One day,I found a " + adjective + " " + noun + " in my backyard.")
+print("It was covered in " + liquid + " and had a note that said,")
+print( verb + " me if you dare!")
+print("I decided to " + verb + " it and see what would happen.")
